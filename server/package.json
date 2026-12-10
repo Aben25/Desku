@@ -16,7 +16,7 @@
   "dependencies": {
     "@composio/core": "^0.22.0",
     "openai": "^7.28.0",
-    "ws": "^8.22.0"
+    "ws": "^8.23.2"
   },
   "devDependencies": {
     "@types/node": "^26.6.4",
